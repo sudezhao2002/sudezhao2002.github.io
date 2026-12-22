@@ -523,7 +523,7 @@ img {
 .section-icon {
   flex-shrink: 0;
   font-family: "Segoe UI Emoji", "Apple Color Emoji", sans-serif;
-  font-size: 0.7em;
+  font-size: inherit;
   line-height: 1;
 }
 
